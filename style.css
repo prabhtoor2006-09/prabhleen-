@@ -1,0 +1,55 @@
+/* h1{
+    color:aquamarine;
+}
+h2{
+    color:aqua;
+
+}
+#heading1{
+    color:yellow;
+
+button{
+    color:brown;
+    background-color:rgb(248, 203, 148);
+}
+body{
+    background-color:#ffff00;
+} */
+
+/* *{
+    color:pink;
+    font-family:'Times New Roman', Times, serif ;
+}-univerasal selector all elemnets
+
+h1{ it will be given priority
+    color:green 
+}
+
+#heading1{
+    color:yellow;
+} */
+/* .myname{
+    color:pink;
+} */
+
+/* .myclass{ #set same id fro multiple 
+} */
+
+
+/* button{color:green} */
+
+/* *{
+                color:white;
+            }
+#navbar{
+height:60px;
+ background-color:#0f1111;
+            }
+#logo{
+                color:yellow;
+                font-size:larger;
+            }
+a{
+        margin-right:200px;
+    } */
+     
